@@ -3,6 +3,7 @@
     --visit-card: #fffcf6;
 }
 .visit-section {
+    color: #191511;
     padding-block: clamp(2.75rem, 6vw, 5.5rem);
     background: var(--visit-sand);
 }
