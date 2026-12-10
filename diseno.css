@@ -131,7 +131,7 @@ summary::marker { color: #94420f; }
     .contact-lenses .panel-copy { grid-row: 1; }
 }
 @media (max-width: 610px) {
-    h1 { font-size: clamp(3.1rem, 12vw, 5rem); }
+    h1 { font-size: clamp(2.2rem, 11.5vw, 5rem); overflow-wrap: anywhere; }
     .contact-grid, .company-benefits { grid-template-columns: 1fr; gap: 1rem; }
     .closing-inner { flex-wrap: wrap; gap: .15rem 1rem; padding-block: .65rem; }
     .closing nav { gap: .5rem 1rem; }
