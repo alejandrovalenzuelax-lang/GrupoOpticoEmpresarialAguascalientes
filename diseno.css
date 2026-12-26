@@ -228,7 +228,7 @@ summary::marker { color: #94420f; }
 .service-smart .smart-copy > p:first-child { margin-top: 0; }
 .service-smart .service-info { margin-top: 2.75rem; }
 .service-info h2 { font-size: clamp(1.55rem, 3vw, 2.35rem); margin-block: 1.5rem .5rem; }
-.service-info p + p { margin-top: .75rem; }
+.service-info p + p, .service-info h1 + p { margin-top: .75rem; }
 
 @media (max-width: 900px) {
     .mica-options { grid-template-columns: repeat(2, minmax(0, 1fr)); }
