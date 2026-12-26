@@ -215,3 +215,10 @@
     .entrance-copy { padding: 1.1rem; }
     .entrance-copy img { display: none; }
 }
+
+.faq { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 1rem clamp(1.5rem, 5vw, 5rem); padding-block: clamp(2.75rem, 6vw, 5.5rem); }
+.faq-intro p { margin-top: .75rem; color: var(--muted); }
+.faq .folds { margin: 0; }
+@media (max-width: 700px) {
+    .faq { grid-template-columns: minmax(0, 1fr); }
+}
