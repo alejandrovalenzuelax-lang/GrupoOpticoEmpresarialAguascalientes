@@ -247,3 +247,7 @@ summary::marker { color: #94420f; }
     .footer-bottom { grid-template-columns: 1fr; gap: .1rem; }
     .mica-options { grid-template-columns: 1fr; }
 }
+
+.cover-action .lema, .footer-lema { text-wrap: balance; }
+.cover-action .lema { margin-bottom: .35rem; font-size: clamp(1.3rem, 2vw, 1.7rem); font-weight: 760; line-height: 1.15; letter-spacing: -.025em; }
+.footer-lema { padding-bottom: clamp(1.4rem, 3vw, 2.4rem); font-size: clamp(1.7rem, 4.2vw, 3.2rem); font-weight: 760; line-height: 1.08; letter-spacing: -.04em; color: var(--orange); }
