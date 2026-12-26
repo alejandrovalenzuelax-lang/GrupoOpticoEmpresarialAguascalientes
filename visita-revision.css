@@ -178,3 +178,17 @@
 .business-section .business-proof {
     border-color: #604d40;
 }
+
+.visit-photos { margin-top: 1rem; }
+.visit-photos summary { list-style: none; }
+.visit-photos summary::-webkit-details-marker { display: none; }
+.visit-photos > div {
+    display: grid;
+    grid-template-columns: 466fr 455fr 957fr;
+    gap: .75rem;
+    margin-top: 1rem;
+}
+.visit-photos img { width: 100%; height: auto; }
+@media (max-width: 700px) {
+    .visit-photos > div { grid-template-columns: 1fr; }
+}
